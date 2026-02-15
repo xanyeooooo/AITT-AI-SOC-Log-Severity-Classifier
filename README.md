@@ -60,9 +60,6 @@ Attack categories include:
 - Generic
 - Analysis
 
-Original dataset source:  
-Moustafa & Slay, UNSW-NB15 Dataset :contentReference[oaicite:1]{index=1}
-
 ---
 
 ## 🔄 Priority Mapping Strategy
